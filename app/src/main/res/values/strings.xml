@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Siam Codex Glory</string>
+    <string name="brand_title">SIAM CODEX GLORY</string>
+    <string name="brand_subtitle_runner">PYTHON RUNNER</string>
+    <string name="splash_footer">© 2026 SIAM CODEX - All Rights Reserved</string>
+    <string name="footer_made_by">Made by SIAM CODEX</string>
+    <string name="footer_powered_by">Powered by SIAM CODEX</string>
+    <string name="footer_admin_only">SIAM CODEX Admin Only</string>
+
+    <!-- Login Screen -->
+    <string name="login_enter_key_placeholder">Enter Key</string>
+    <string name="login_unlock_button">UNLOCK</string>
+    <string name="login_verifying">Verifying key with SIAM CODEX Server…</string>
+    <string name="login_error_invalid_key">Invalid Key - Contact SIAM CODEX</string>
+    <string name="login_error_empty_key">Please enter your access key</string>
+    <string name="login_saved_key_hint">Saved key loaded automatically</string>
+
+    <!-- Top Bar & Status -->
+    <string name="status_ready">Ready</string>
+    <string name="status_running">RUNNING</string>
+    <string name="status_idle">IDLE</string>
+    <string name="status_updating">UPDATING</string>
+    <string name="cd_app_logo">SIAM CODEX GLORY logo</string>
+    <string name="cd_logout">Log out</string>
+    <string name="cd_send_input">Send console input</string>
+    <string name="cd_minimize_floating">Minimize floating console</string>
+    <string name="cd_close_floating">Close floating console and return to full screen</string>
+    <string name="cd_open_floating">Expand floating console</string>
+
+    <!-- Console Screen -->
+    <string name="console_header_title">LIVE CONSOLE</string>
+    <string name="console_btn_start">START</string>
+    <string name="console_btn_stop">STOP</string>
+    <string name="console_btn_restart">RESTART</string>
+    <string name="console_btn_copy_log">COPY LOG</string>
+    <string name="console_btn_floating">FLOATING</string>
+    <string name="console_btn_open">OPEN</string>
+    <string name="console_input_placeholder">Type here only when asked for input…</string>
+    <string name="console_input_prompt_active">Awaiting your input… type &amp; tap Send</string>
+    <string name="console_copied_snackbar">Console logs copied to clipboard</string>
+    <string name="console_empty_hint">Ready - press START to sync &amp; launch SIAM CODEX GLORY</string>
+
+    <!-- Admin Panel -->
+    <string name="admin_header_title">SIAM CODEX GLORY - ADMIN PANEL</string>
+    <string name="admin_section_github">GitHub Settings</string>
+    <string name="admin_pat_label">GitHub Personal Access Token (PAT)</string>
+    <string name="admin_pat_placeholder">[YOUR_GITHUB_PAT_HERE]</string>
+    <string name="admin_repo_label">Repository Name (owner/repo)</string>
+    <string name="admin_branch_label">Branch</string>
+    <string name="admin_btn_save_settings">SAVE SETTINGS</string>
+    <string name="admin_section_upload">Upload Script / Zip Package</string>
+    <string name="admin_btn_upload_file">UPLOAD FILE / APP.ZIP</string>
+    <string name="admin_no_file_selected">No file selected — will package current main.py &amp; requirements.txt</string>
+    <string name="admin_section_version">Release Version</string>
+    <string name="admin_version_placeholder">e.g. v1.1, v1.2</string>
+    <string name="admin_section_requirements">Requirements (requirements.txt)</string>
+    <string name="admin_requirements_placeholder">Paste requirements.txt packages here…</string>
+    <string name="admin_btn_save_publish">SAVE &amp; PUBLISH</string>
+    <string name="admin_publish_success">Published Successfully by SIAM CODEX</string>
+    <string name="admin_section_keys">User Keys Management</string>
+    <string name="admin_btn_create_key">CREATE NEW KEY</string>
+    <string name="admin_btn_delete_key">Delete key</string>
+    <string name="admin_new_key_placeholder">Enter custom key or auto-generate</string>
+    <string name="admin_section_status">All Users Status</string>
+    <string name="admin_stat_online">Active Keys</string>
+    <string name="admin_stat_version">Live Version</string>
+    <string name="admin_stat_last_update">Last Update</string>
+    <string name="admin_btn_refresh_repo">SYNC FROM GITHUB</string>
+    <string name="admin_btn_open_console">OPEN CONSOLE</string>
+</resources>

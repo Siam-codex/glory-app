@@ -1,0 +1,6 @@
+{
+  "name": "Siam Codex Glory",
+  "description": "Python script runner and GitHub-synced console with floating mode and admin management panel by SIAM CODEX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
