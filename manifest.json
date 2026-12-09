@@ -1,9 +1,0 @@
-{
-  "app_name": "SIAM CODEX GLORY",
-  "version": "v1.0",
-  "zip_url": "https://raw.githubusercontent.com/Siam-codex/glory-app-detabase/main/app.zip",
-  "main_file": "main.py",
-  "requirements_file": "requirements.txt",
-  "updated_by": "SIAM CODEX",
-  "last_update": "2026-01-01"
-}
